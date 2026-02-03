@@ -1,0 +1,2162 @@
+{
+    "spec": {
+        "slide_size": {
+            "width_emu": 18288000,
+            "height_emu": 10287000
+        },
+        "media": [],
+        "slides": [
+            {
+                "index": 0,
+                "layout": "Blank",
+                "background": {
+                    "type": "BACKGROUND (5)"
+                },
+                "elements": [
+                    {
+                        "name": "Freeform 2",
+                        "rotation": 192.9,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": -917503,
+                                "y": -1911583,
+                                "w": 20123007,
+                                "h": 14110167
+                            },
+                            "pct": {
+                                "x": -0.0502,
+                                "y": -0.1858,
+                                "w": 1.1003,
+                                "h": 1.3717
+                            }
+                        },
+                        "fill": {
+                            "type": "PICTURE (6)",
+                            "color": null,
+                            "image": {
+                                "media_id": "image1.jpeg",
+                                "relationship_id": "rId1"
+                            }
+                        },
+                        "type": "text",
+                        "text": "",
+                        "paragraphs": [
+                            {
+                                "text": "",
+                                "alignment": null,
+                                "runs": []
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 3",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 3333469,
+                                "y": 1337198,
+                                "w": 11634068,
+                                "h": 5142580
+                            },
+                            "pct": {
+                                "x": 0.1823,
+                                "y": 0.13,
+                                "w": 0.6362,
+                                "h": 0.4999
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "startup",
+                        "paragraphs": [
+                            {
+                                "text": "startup",
+                                "alignment": "CENTER (2)",
+                                "runs": [
+                                    {
+                                        "text": "startup",
+                                        "font": {
+                                            "name": "Futura Bold",
+                                            "size_pt": 270.35,
+                                            "bold": true,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "AutoShape 4",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 1035203,
+                                "y": 7760935,
+                                "w": 16230600,
+                                "h": 0
+                            },
+                            "pct": {
+                                "x": 0.0566,
+                                "y": 0.7544,
+                                "w": 0.8875,
+                                "h": 0
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "",
+                        "paragraphs": [
+                            {
+                                "text": "",
+                                "alignment": null,
+                                "runs": []
+                            }
+                        ]
+                    },
+                    {
+                        "name": "AutoShape 5",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 1028700,
+                                "y": 9258300,
+                                "w": 16230600,
+                                "h": 0
+                            },
+                            "pct": {
+                                "x": 0.0563,
+                                "y": 0.9,
+                                "w": 0.8875,
+                                "h": 0
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "",
+                        "paragraphs": [
+                            {
+                                "text": "",
+                                "alignment": null,
+                                "runs": []
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Freeform 6",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 952500,
+                                "y": 1028700,
+                                "w": 1534541,
+                                "h": 1534541
+                            },
+                            "pct": {
+                                "x": 0.0521,
+                                "y": 0.1,
+                                "w": 0.0839,
+                                "h": 0.1492
+                            }
+                        },
+                        "fill": {
+                            "type": "PICTURE (6)",
+                            "color": null,
+                            "image": {
+                                "media_id": "image2.png",
+                                "relationship_id": "rId2"
+                            }
+                        },
+                        "type": "text",
+                        "text": "",
+                        "paragraphs": [
+                            {
+                                "text": "",
+                                "alignment": null,
+                                "runs": []
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Group 7",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 16963636,
+                                "y": 8037160,
+                                "w": 295664,
+                                "h": 259194
+                            },
+                            "pct": {
+                                "x": 0.9276,
+                                "y": 0.7813,
+                                "w": 0.0162,
+                                "h": 0.0252
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "shape",
+                        "geometry": "GROUP (6)"
+                    },
+                    {
+                        "name": "TextBox 10",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 15394498,
+                                "y": 1000125,
+                                "w": 1864802,
+                                "h": 593410
+                            },
+                            "pct": {
+                                "x": 0.8418,
+                                "y": 0.0972,
+                                "w": 0.102,
+                                "h": 0.0577
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "STUDIO SHODWE",
+                        "paragraphs": [
+                            {
+                                "text": "STUDIO SHODWE",
+                                "alignment": "RIGHT (3)",
+                                "runs": [
+                                    {
+                                        "text": "STUDIO SHODWE",
+                                        "font": {
+                                            "name": "Montserrat",
+                                            "size_pt": 17.6,
+                                            "bold": null,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 11",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 1028700,
+                                "y": 8109746,
+                                "w": 2265114,
+                                "h": 315081
+                            },
+                            "pct": {
+                                "x": 0.0563,
+                                "y": 0.7883,
+                                "w": 0.1239,
+                                "h": 0.0306
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "present by:",
+                        "paragraphs": [
+                            {
+                                "text": "present by:",
+                                "alignment": "LEFT (1)",
+                                "runs": [
+                                    {
+                                        "text": "present by:",
+                                        "font": {
+                                            "name": "Montserrat",
+                                            "size_pt": 18.45,
+                                            "bold": null,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 12",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 7547024,
+                                "y": 8062111,
+                                "w": 3206958,
+                                "h": 918210
+                            },
+                            "pct": {
+                                "x": 0.4127,
+                                "y": 0.7837,
+                                "w": 0.1754,
+                                "h": 0.0893
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. ",
+                        "paragraphs": [
+                            {
+                                "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. ",
+                                "alignment": "JUSTIFY (4)",
+                                "runs": [
+                                    {
+                                        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. ",
+                                        "font": {
+                                            "name": "Montserrat",
+                                            "size_pt": 15,
+                                            "bold": null,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 13",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 12675774,
+                                "y": 8630764,
+                                "w": 4583526,
+                                "h": 315081
+                            },
+                            "pct": {
+                                "x": 0.6931,
+                                "y": 0.839,
+                                "w": 0.2506,
+                                "h": 0.0306
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "www.reallygreatsite.com",
+                        "paragraphs": [
+                            {
+                                "text": "www.reallygreatsite.com",
+                                "alignment": "RIGHT (3)",
+                                "runs": [
+                                    {
+                                        "text": "www.reallygreatsite.com",
+                                        "font": {
+                                            "name": "Montserrat",
+                                            "size_pt": 18.45,
+                                            "bold": null,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 14",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 1028700,
+                                "y": 8434353,
+                                "w": 3424311,
+                                "h": 475880
+                            },
+                            "pct": {
+                                "x": 0.0563,
+                                "y": 0.8199,
+                                "w": 0.1872,
+                                "h": 0.0463
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "AARON LOEB",
+                        "paragraphs": [
+                            {
+                                "text": "AARON LOEB",
+                                "alignment": "LEFT (1)",
+                                "runs": [
+                                    {
+                                        "text": "AARON LOEB",
+                                        "font": {
+                                            "name": "Montserrat Bold",
+                                            "size_pt": 27.9,
+                                            "bold": true,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 15",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 4157518,
+                                "y": 5881647,
+                                "w": 2471265,
+                                "h": 598131
+                            },
+                            "pct": {
+                                "x": 0.2273,
+                                "y": 0.5718,
+                                "w": 0.1351,
+                                "h": 0.0581
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "PITCH DECK PRESENTATION",
+                        "paragraphs": [
+                            {
+                                "text": "PITCH DECK PRESENTATION",
+                                "alignment": "LEFT (1)",
+                                "runs": [
+                                    {
+                                        "text": "PITCH DECK PRESENTATION",
+                                        "font": {
+                                            "name": "Montserrat Bold",
+                                            "size_pt": 19.9,
+                                            "bold": true,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "index": 1,
+                "layout": "Blank",
+                "background": {
+                    "type": "BACKGROUND (5)"
+                },
+                "elements": [
+                    {
+                        "name": "Freeform 2",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 0,
+                                "y": 0,
+                                "w": 18288000,
+                                "h": 10287000
+                            },
+                            "pct": {
+                                "x": 0,
+                                "y": 0,
+                                "w": 1,
+                                "h": 1
+                            }
+                        },
+                        "fill": {
+                            "type": "PICTURE (6)",
+                            "color": null,
+                            "image": {
+                                "media_id": "image4.jpeg",
+                                "relationship_id": "rId1"
+                            }
+                        },
+                        "type": "text",
+                        "text": "",
+                        "paragraphs": [
+                            {
+                                "text": "",
+                                "alignment": null,
+                                "runs": []
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 3",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 1028700,
+                                "y": 2416377,
+                                "w": 7834356,
+                                "h": 2054784
+                            },
+                            "pct": {
+                                "x": 0.0563,
+                                "y": 0.2349,
+                                "w": 0.4284,
+                                "h": 0.1997
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "introduction",
+                        "paragraphs": [
+                            {
+                                "text": "introduction",
+                                "alignment": "LEFT (1)",
+                                "runs": [
+                                    {
+                                        "text": "introduction",
+                                        "font": {
+                                            "name": "Futura Bold",
+                                            "size_pt": 107.65,
+                                            "bold": true,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 4",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 9317525,
+                                "y": 2806902,
+                                "w": 5870759,
+                                "h": 2473960
+                            },
+                            "pct": {
+                                "x": 0.5095,
+                                "y": 0.2729,
+                                "w": 0.321,
+                                "h": 0.2405
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+                        "paragraphs": [
+                            {
+                                "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+                                "alignment": "JUSTIFY (4)",
+                                "runs": [
+                                    {
+                                        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+                                        "font": {
+                                            "name": "Montserrat",
+                                            "size_pt": 16,
+                                            "bold": null,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 5",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 9317525,
+                                "y": 6031806,
+                                "w": 5870759,
+                                "h": 2473960
+                            },
+                            "pct": {
+                                "x": 0.5095,
+                                "y": 0.5864,
+                                "w": 0.321,
+                                "h": 0.2405
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+                        "paragraphs": [
+                            {
+                                "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+                                "alignment": "JUSTIFY (4)",
+                                "runs": [
+                                    {
+                                        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+                                        "font": {
+                                            "name": "Montserrat",
+                                            "size_pt": 16,
+                                            "bold": null,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 6",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 1636917,
+                                "y": 1038225,
+                                "w": 1864802,
+                                "h": 499204
+                            },
+                            "pct": {
+                                "x": 0.0895,
+                                "y": 0.1009,
+                                "w": 0.102,
+                                "h": 0.0485
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "STUDIO SHODWE",
+                        "paragraphs": [
+                            {
+                                "text": "STUDIO SHODWE",
+                                "alignment": "JUSTIFY (4)",
+                                "runs": [
+                                    {
+                                        "text": "STUDIO SHODWE",
+                                        "font": {
+                                            "name": "Montserrat Bold",
+                                            "size_pt": 17.6,
+                                            "bold": true,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Freeform 7",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 1028700,
+                                "y": 1084453,
+                                "w": 397223,
+                                "h": 397223
+                            },
+                            "pct": {
+                                "x": 0.0563,
+                                "y": 0.1054,
+                                "w": 0.0217,
+                                "h": 0.0386
+                            }
+                        },
+                        "fill": {
+                            "type": "PICTURE (6)",
+                            "color": null,
+                            "image": {
+                                "media_id": "image2.png",
+                                "relationship_id": "rId2"
+                            }
+                        },
+                        "type": "text",
+                        "text": "",
+                        "paragraphs": [
+                            {
+                                "text": "",
+                                "alignment": null,
+                                "runs": []
+                            }
+                        ]
+                    },
+                    {
+                        "name": "AutoShape 8",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 1028700,
+                                "y": 9248775,
+                                "w": 16230600,
+                                "h": 0
+                            },
+                            "pct": {
+                                "x": 0.0563,
+                                "y": 0.8991,
+                                "w": 0.8875,
+                                "h": 0
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "",
+                        "paragraphs": [
+                            {
+                                "text": "",
+                                "alignment": null,
+                                "runs": []
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 9",
+                        "rotation": 90,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 14926268,
+                                "y": 3182788,
+                                "w": 4421841,
+                                "h": 225171
+                            },
+                            "pct": {
+                                "x": 0.8162,
+                                "y": 0.3094,
+                                "w": 0.2418,
+                                "h": 0.0219
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "PITCH DECK PRESENTATION",
+                        "paragraphs": [
+                            {
+                                "text": "PITCH DECK PRESENTATION",
+                                "alignment": "LEFT (1)",
+                                "runs": [
+                                    {
+                                        "text": "PITCH DECK PRESENTATION",
+                                        "font": {
+                                            "name": "Montserrat",
+                                            "size_pt": 16,
+                                            "bold": null,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "index": 2,
+                "layout": "Blank",
+                "background": {
+                    "type": "BACKGROUND (5)"
+                },
+                "elements": [
+                    {
+                        "name": "Freeform 2",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 0,
+                                "y": 0,
+                                "w": 18288000,
+                                "h": 10287000
+                            },
+                            "pct": {
+                                "x": 0,
+                                "y": 0,
+                                "w": 1,
+                                "h": 1
+                            }
+                        },
+                        "fill": {
+                            "type": "PICTURE (6)",
+                            "color": null,
+                            "image": {
+                                "media_id": "image5.jpeg",
+                                "relationship_id": "rId1"
+                            }
+                        },
+                        "type": "text",
+                        "text": "",
+                        "paragraphs": [
+                            {
+                                "text": "",
+                                "alignment": null,
+                                "runs": []
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 3",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 1225256,
+                                "y": 5591764,
+                                "w": 6311321,
+                                "h": 3163167
+                            },
+                            "pct": {
+                                "x": 0.067,
+                                "y": 0.5436,
+                                "w": 0.3451,
+                                "h": 0.3075
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "our services",
+                        "paragraphs": [
+                            {
+                                "text": "our services",
+                                "alignment": "LEFT (1)",
+                                "runs": [
+                                    {
+                                        "text": "our services",
+                                        "font": {
+                                            "name": "Futura Bold",
+                                            "size_pt": 107.65,
+                                            "bold": true,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "AutoShape 4",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 1028700,
+                                "y": 9248775,
+                                "w": 16230600,
+                                "h": 0
+                            },
+                            "pct": {
+                                "x": 0.0563,
+                                "y": 0.8991,
+                                "w": 0.8875,
+                                "h": 0
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "",
+                        "paragraphs": [
+                            {
+                                "text": "",
+                                "alignment": null,
+                                "runs": []
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 5",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 6704299,
+                                "y": 2441489,
+                                "w": 4879402,
+                                "h": 2197735
+                            },
+                            "pct": {
+                                "x": 0.3666,
+                                "y": 0.2373,
+                                "w": 0.2668,
+                                "h": 0.2136
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. ",
+                        "paragraphs": [
+                            {
+                                "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. ",
+                                "alignment": "JUSTIFY (4)",
+                                "runs": [
+                                    {
+                                        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. ",
+                                        "font": {
+                                            "name": "Montserrat",
+                                            "size_pt": 16,
+                                            "bold": null,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 6",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 12379898,
+                                "y": 2441489,
+                                "w": 4879402,
+                                "h": 2197735
+                            },
+                            "pct": {
+                                "x": 0.6769,
+                                "y": 0.2373,
+                                "w": 0.2668,
+                                "h": 0.2136
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. ",
+                        "paragraphs": [
+                            {
+                                "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. ",
+                                "alignment": "JUSTIFY (4)",
+                                "runs": [
+                                    {
+                                        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. ",
+                                        "font": {
+                                            "name": "Montserrat",
+                                            "size_pt": 16,
+                                            "bold": null,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 7",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 6704299,
+                                "y": 1884622,
+                                "w": 1303345,
+                                "h": 264160
+                            },
+                            "pct": {
+                                "x": 0.3666,
+                                "y": 0.1832,
+                                "w": 0.0713,
+                                "h": 0.0257
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "Service 01",
+                        "paragraphs": [
+                            {
+                                "text": "Service 01",
+                                "alignment": "LEFT (1)",
+                                "runs": [
+                                    {
+                                        "text": "Service 01",
+                                        "font": {
+                                            "name": "Montserrat Bold",
+                                            "size_pt": 16,
+                                            "bold": true,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 8",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 12379898,
+                                "y": 1884622,
+                                "w": 1303345,
+                                "h": 264160
+                            },
+                            "pct": {
+                                "x": 0.6769,
+                                "y": 0.1832,
+                                "w": 0.0713,
+                                "h": 0.0257
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "Service 02",
+                        "paragraphs": [
+                            {
+                                "text": "Service 02",
+                                "alignment": "LEFT (1)",
+                                "runs": [
+                                    {
+                                        "text": "Service 02",
+                                        "font": {
+                                            "name": "Montserrat Bold",
+                                            "size_pt": 16,
+                                            "bold": true,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 9",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 1833473,
+                                "y": 1038225,
+                                "w": 1864802,
+                                "h": 499204
+                            },
+                            "pct": {
+                                "x": 0.1003,
+                                "y": 0.1009,
+                                "w": 0.102,
+                                "h": 0.0485
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "STUDIO SHODWE",
+                        "paragraphs": [
+                            {
+                                "text": "STUDIO SHODWE",
+                                "alignment": "JUSTIFY (4)",
+                                "runs": [
+                                    {
+                                        "text": "STUDIO SHODWE",
+                                        "font": {
+                                            "name": "Montserrat Bold",
+                                            "size_pt": 17.6,
+                                            "bold": true,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Freeform 10",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 1225256,
+                                "y": 1084453,
+                                "w": 397223,
+                                "h": 397223
+                            },
+                            "pct": {
+                                "x": 0.067,
+                                "y": 0.1054,
+                                "w": 0.0217,
+                                "h": 0.0386
+                            }
+                        },
+                        "fill": {
+                            "type": "PICTURE (6)",
+                            "color": null,
+                            "image": {
+                                "media_id": "image2.png",
+                                "relationship_id": "rId2"
+                            }
+                        },
+                        "type": "text",
+                        "text": "",
+                        "paragraphs": [
+                            {
+                                "text": "",
+                                "alignment": null,
+                                "runs": []
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 11",
+                        "rotation": 90,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 15043616,
+                                "y": 6271416,
+                                "w": 4421841,
+                                "h": 225171
+                            },
+                            "pct": {
+                                "x": 0.8226,
+                                "y": 0.6096,
+                                "w": 0.2418,
+                                "h": 0.0219
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "PITCH DECK PRESENTATION",
+                        "paragraphs": [
+                            {
+                                "text": "PITCH DECK PRESENTATION",
+                                "alignment": "RIGHT (3)",
+                                "runs": [
+                                    {
+                                        "text": "PITCH DECK PRESENTATION",
+                                        "font": {
+                                            "name": "Montserrat",
+                                            "size_pt": 16,
+                                            "bold": null,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "index": 3,
+                "layout": "Blank",
+                "background": {
+                    "type": "BACKGROUND (5)"
+                },
+                "elements": [
+                    {
+                        "name": "Freeform 2",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 0,
+                                "y": 0,
+                                "w": 18288000,
+                                "h": 10287000
+                            },
+                            "pct": {
+                                "x": 0,
+                                "y": 0,
+                                "w": 1,
+                                "h": 1
+                            }
+                        },
+                        "fill": {
+                            "type": "PICTURE (6)",
+                            "color": null,
+                            "image": {
+                                "media_id": "image6.jpeg",
+                                "relationship_id": "rId1"
+                            }
+                        },
+                        "type": "text",
+                        "text": "",
+                        "paragraphs": [
+                            {
+                                "text": "",
+                                "alignment": null,
+                                "runs": []
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 3",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 9571729,
+                                "y": 2400078,
+                                "w": 6311321,
+                                "h": 3163167
+                            },
+                            "pct": {
+                                "x": 0.5234,
+                                "y": 0.2333,
+                                "w": 0.3451,
+                                "h": 0.3075
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "market analysis",
+                        "paragraphs": [
+                            {
+                                "text": "market analysis",
+                                "alignment": "LEFT (1)",
+                                "runs": [
+                                    {
+                                        "text": "market analysis",
+                                        "font": {
+                                            "name": "Futura Bold",
+                                            "size_pt": 107.65,
+                                            "bold": true,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 4",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 9571729,
+                                "y": 6372013,
+                                "w": 5870759,
+                                "h": 2473960
+                            },
+                            "pct": {
+                                "x": 0.5234,
+                                "y": 0.6194,
+                                "w": 0.321,
+                                "h": 0.2405
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+                        "paragraphs": [
+                            {
+                                "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+                                "alignment": "JUSTIFY (4)",
+                                "runs": [
+                                    {
+                                        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+                                        "font": {
+                                            "name": "Montserrat",
+                                            "size_pt": 16,
+                                            "bold": null,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Picture 5",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 344402,
+                                "y": 2307808,
+                                "w": 8211575,
+                                "h": 7222463
+                            },
+                            "pct": {
+                                "x": 0.0188,
+                                "y": 0.2243,
+                                "w": 0.449,
+                                "h": 0.7021
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "image",
+                        "media_id": "image.png"
+                    },
+                    {
+                        "name": "AutoShape 6",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 17240250,
+                                "y": 1028709,
+                                "w": 9525,
+                                "h": 9828858
+                            },
+                            "pct": {
+                                "x": 0.9427,
+                                "y": 0.1,
+                                "w": 0.0005,
+                                "h": 0.9555
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "",
+                        "paragraphs": [
+                            {
+                                "text": "",
+                                "alignment": null,
+                                "runs": []
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 7",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 1636917,
+                                "y": 1038225,
+                                "w": 1864802,
+                                "h": 499204
+                            },
+                            "pct": {
+                                "x": 0.0895,
+                                "y": 0.1009,
+                                "w": 0.102,
+                                "h": 0.0485
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "STUDIO SHODWE",
+                        "paragraphs": [
+                            {
+                                "text": "STUDIO SHODWE",
+                                "alignment": "JUSTIFY (4)",
+                                "runs": [
+                                    {
+                                        "text": "STUDIO SHODWE",
+                                        "font": {
+                                            "name": "Montserrat Bold",
+                                            "size_pt": 17.6,
+                                            "bold": true,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Freeform 8",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 1028700,
+                                "y": 1084453,
+                                "w": 397223,
+                                "h": 397223
+                            },
+                            "pct": {
+                                "x": 0.0563,
+                                "y": 0.1054,
+                                "w": 0.0217,
+                                "h": 0.0386
+                            }
+                        },
+                        "fill": {
+                            "type": "PICTURE (6)",
+                            "color": null,
+                            "image": {
+                                "media_id": "image2.png",
+                                "relationship_id": "rId3"
+                            }
+                        },
+                        "type": "text",
+                        "text": "",
+                        "paragraphs": [
+                            {
+                                "text": "",
+                                "alignment": null,
+                                "runs": []
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 9",
+                        "rotation": 90,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 14629978,
+                                "y": 6934794,
+                                "w": 4421841,
+                                "h": 225171
+                            },
+                            "pct": {
+                                "x": 0.8,
+                                "y": 0.6741,
+                                "w": 0.2418,
+                                "h": 0.0219
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "PITCH DECK PRESENTATION",
+                        "paragraphs": [
+                            {
+                                "text": "PITCH DECK PRESENTATION",
+                                "alignment": "RIGHT (3)",
+                                "runs": [
+                                    {
+                                        "text": "PITCH DECK PRESENTATION",
+                                        "font": {
+                                            "name": "Montserrat",
+                                            "size_pt": 16,
+                                            "bold": null,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "index": 4,
+                "layout": "Blank",
+                "background": {
+                    "type": "BACKGROUND (5)"
+                },
+                "elements": [
+                    {
+                        "name": "Freeform 2",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 0,
+                                "y": 0,
+                                "w": 18288000,
+                                "h": 10287000
+                            },
+                            "pct": {
+                                "x": 0,
+                                "y": 0,
+                                "w": 1,
+                                "h": 1
+                            }
+                        },
+                        "fill": {
+                            "type": "PICTURE (6)",
+                            "color": null,
+                            "image": {
+                                "media_id": "image8.jpeg",
+                                "relationship_id": "rId1"
+                            }
+                        },
+                        "type": "text",
+                        "text": "",
+                        "paragraphs": [
+                            {
+                                "text": "",
+                                "alignment": null,
+                                "runs": []
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 3",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 1028700,
+                                "y": 5236064,
+                                "w": 11577520,
+                                "h": 3975737
+                            },
+                            "pct": {
+                                "x": 0.0563,
+                                "y": 0.509,
+                                "w": 0.6331,
+                                "h": 0.3865
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "get in touch with us",
+                        "paragraphs": [
+                            {
+                                "text": "get in touch with us",
+                                "alignment": "LEFT (1)",
+                                "runs": [
+                                    {
+                                        "text": "get in touch with us",
+                                        "font": {
+                                            "name": "Futura Bold",
+                                            "size_pt": 135,
+                                            "bold": true,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "AutoShape 4",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 1028700,
+                                "y": 1104033,
+                                "w": 16230600,
+                                "h": 0
+                            },
+                            "pct": {
+                                "x": 0.0563,
+                                "y": 0.1073,
+                                "w": 0.8875,
+                                "h": 0
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "",
+                        "paragraphs": [
+                            {
+                                "text": "",
+                                "alignment": null,
+                                "runs": []
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 5",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 15962388,
+                                "y": 1556733,
+                                "w": 1296912,
+                                "h": 499204
+                            },
+                            "pct": {
+                                "x": 0.8728,
+                                "y": 0.1513,
+                                "w": 0.0709,
+                                "h": 0.0485
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "STUDIO SHODWE",
+                        "paragraphs": [
+                            {
+                                "text": "STUDIO SHODWE",
+                                "alignment": "JUSTIFY (4)",
+                                "runs": [
+                                    {
+                                        "text": "STUDIO SHODWE",
+                                        "font": {
+                                            "name": "Montserrat Bold",
+                                            "size_pt": 17.6,
+                                            "bold": true,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Freeform 6",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 15354171,
+                                "y": 1602961,
+                                "w": 397223,
+                                "h": 397223
+                            },
+                            "pct": {
+                                "x": 0.8396,
+                                "y": 0.1558,
+                                "w": 0.0217,
+                                "h": 0.0386
+                            }
+                        },
+                        "fill": {
+                            "type": "PICTURE (6)",
+                            "color": null,
+                            "image": {
+                                "media_id": "image2.png",
+                                "relationship_id": "rId2"
+                            }
+                        },
+                        "type": "text",
+                        "text": "",
+                        "paragraphs": [
+                            {
+                                "text": "",
+                                "alignment": null,
+                                "runs": []
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 7",
+                        "rotation": 90,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": -1069636,
+                                "y": 3701296,
+                                "w": 4421841,
+                                "h": 225171
+                            },
+                            "pct": {
+                                "x": -0.0585,
+                                "y": 0.3598,
+                                "w": 0.2418,
+                                "h": 0.0219
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "PITCH DECK PRESENTATION",
+                        "paragraphs": [
+                            {
+                                "text": "PITCH DECK PRESENTATION",
+                                "alignment": "LEFT (1)",
+                                "runs": [
+                                    {
+                                        "text": "PITCH DECK PRESENTATION",
+                                        "font": {
+                                            "name": "Montserrat",
+                                            "size_pt": 16,
+                                            "bold": null,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 8",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 13347615,
+                                "y": 5635295,
+                                "w": 1413466,
+                                "h": 288718
+                            },
+                            "pct": {
+                                "x": 0.7299,
+                                "y": 0.5478,
+                                "w": 0.0773,
+                                "h": 0.0281
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "EMAIL",
+                        "paragraphs": [
+                            {
+                                "text": "EMAIL",
+                                "alignment": "LEFT (1)",
+                                "runs": [
+                                    {
+                                        "text": "EMAIL",
+                                        "font": {
+                                            "name": "Montserrat Bold",
+                                            "size_pt": 17.6,
+                                            "bold": true,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 9",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 13347615,
+                                "y": 8575962,
+                                "w": 1413466,
+                                "h": 288718
+                            },
+                            "pct": {
+                                "x": 0.7299,
+                                "y": 0.8337,
+                                "w": 0.0773,
+                                "h": 0.0281
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "ADDRESS",
+                        "paragraphs": [
+                            {
+                                "text": "ADDRESS",
+                                "alignment": "LEFT (1)",
+                                "runs": [
+                                    {
+                                        "text": "ADDRESS",
+                                        "font": {
+                                            "name": "Montserrat Bold",
+                                            "size_pt": 17.6,
+                                            "bold": true,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 10",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 13347615,
+                                "y": 6613443,
+                                "w": 1413466,
+                                "h": 288718
+                            },
+                            "pct": {
+                                "x": 0.7299,
+                                "y": 0.6429,
+                                "w": 0.0773,
+                                "h": 0.0281
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "PHONE",
+                        "paragraphs": [
+                            {
+                                "text": "PHONE",
+                                "alignment": "LEFT (1)",
+                                "runs": [
+                                    {
+                                        "text": "PHONE",
+                                        "font": {
+                                            "name": "Montserrat Bold",
+                                            "size_pt": 17.6,
+                                            "bold": true,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 11",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 13347615,
+                                "y": 7594703,
+                                "w": 1413466,
+                                "h": 288718
+                            },
+                            "pct": {
+                                "x": 0.7299,
+                                "y": 0.7383,
+                                "w": 0.0773,
+                                "h": 0.0281
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "WEBSITE",
+                        "paragraphs": [
+                            {
+                                "text": "WEBSITE",
+                                "alignment": "LEFT (1)",
+                                "runs": [
+                                    {
+                                        "text": "WEBSITE",
+                                        "font": {
+                                            "name": "Montserrat Bold",
+                                            "size_pt": 17.6,
+                                            "bold": true,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 12",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 13347615,
+                                "y": 6040359,
+                                "w": 3572817,
+                                "h": 277274
+                            },
+                            "pct": {
+                                "x": 0.7299,
+                                "y": 0.5872,
+                                "w": 0.1954,
+                                "h": 0.027
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "hello@reallygreatsite.com",
+                        "paragraphs": [
+                            {
+                                "text": "hello@reallygreatsite.com",
+                                "alignment": "LEFT (1)",
+                                "runs": [
+                                    {
+                                        "text": "hello@reallygreatsite.com",
+                                        "font": {
+                                            "name": "Montserrat",
+                                            "size_pt": 15.9,
+                                            "bold": null,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 13",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 13347615,
+                                "y": 8981026,
+                                "w": 3911685,
+                                "h": 277274
+                            },
+                            "pct": {
+                                "x": 0.7299,
+                                "y": 0.873,
+                                "w": 0.2139,
+                                "h": 0.027
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "123 Anywhere St., Any City, ST 12345",
+                        "paragraphs": [
+                            {
+                                "text": "123 Anywhere St., Any City, ST 12345",
+                                "alignment": "LEFT (1)",
+                                "runs": [
+                                    {
+                                        "text": "123 Anywhere St., Any City, ST 12345",
+                                        "font": {
+                                            "name": "Montserrat",
+                                            "size_pt": 15.9,
+                                            "bold": null,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 14",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 13347615,
+                                "y": 7018507,
+                                "w": 2256855,
+                                "h": 277274
+                            },
+                            "pct": {
+                                "x": 0.7299,
+                                "y": 0.6823,
+                                "w": 0.1234,
+                                "h": 0.027
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "+123-456-7890",
+                        "paragraphs": [
+                            {
+                                "text": "+123-456-7890",
+                                "alignment": "LEFT (1)",
+                                "runs": [
+                                    {
+                                        "text": "+123-456-7890",
+                                        "font": {
+                                            "name": "Montserrat",
+                                            "size_pt": 15.9,
+                                            "bold": null,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TextBox 15",
+                        "rotation": 0,
+                        "z_order": null,
+                        "position": {
+                            "emu": {
+                                "x": 13347615,
+                                "y": 7999767,
+                                "w": 2256855,
+                                "h": 277274
+                            },
+                            "pct": {
+                                "x": 0.7299,
+                                "y": 0.7777,
+                                "w": 0.1234,
+                                "h": 0.027
+                            }
+                        },
+                        "fill": {
+                            "type": null,
+                            "color": null,
+                            "image": null
+                        },
+                        "type": "text",
+                        "text": "reallygreatsite.com",
+                        "paragraphs": [
+                            {
+                                "text": "reallygreatsite.com",
+                                "alignment": "LEFT (1)",
+                                "runs": [
+                                    {
+                                        "text": "reallygreatsite.com",
+                                        "font": {
+                                            "name": "Montserrat",
+                                            "size_pt": 15.9,
+                                            "bold": null,
+                                            "italic": null,
+                                            "color": "theme:NOT_THEME_COLOR (0)"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}
